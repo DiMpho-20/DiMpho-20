@@ -21,8 +21,10 @@ A full-stack web logbook for university students, built as a five-person group p
 
 ### Bistro Rush
 
-A 3D game development project featuring interactive gameplay, custom shaders and visual effects.
+A 3D browser cooking game, built as a five-person group project for COMS3006A (Computer Graphics and Visualisation). It features interactive gameplay across three levels, custom GLSL shaders and visual effects.
 
-`Three.js` · `JavaScript` · `Computer Graphics`
+- **My part:** built Level 2, the Lantern Noodle Bar, end to end: a night-time Tokyo street scene, multitasking ramen gameplay (noodles boiling while chashu sears, bowl-first assembly, rush hour) and the boil and steam shaders that show the pot's cooking state live.
 
-[View project →](BISTRO_RUSH_LINK)
+`Three.js` · `JavaScript` · `GLSL` · `Computer Graphics`
+
+[View project →](https://github.com/WendyAmahle/cgv-3D-game)
